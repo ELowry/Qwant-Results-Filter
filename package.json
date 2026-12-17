@@ -22,14 +22,14 @@
 	},
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
-		"@trivago/prettier-plugin-sort-imports": "^6.0.3",
-		"eslint": "^10.16.0",
-		"eslint-config-prettier": "^10.1.9",
-		"eslint-plugin-jsdoc": "^65.6.1",
-		"globals": "^17.14.0",
-		"js-yaml": "^5.5.0",
-		"prettier": "^3.10.1",
+		"@trivago/prettier-plugin-sort-imports": "^7.0.0",
+		"eslint": "^10.17.0",
+		"eslint-config-prettier": "^10.2.0",
+		"eslint-plugin-jsdoc": "^65.8.5",
+		"globals": "^17.15.0",
+		"js-yaml": "^5.6.0",
+		"prettier": "^3.10.3",
 		"prettier-plugin-css-order": "^2.2.0",
-		"web-ext": "^10.8.0"
+		"web-ext": "^10.10.0"
 	}
 }
